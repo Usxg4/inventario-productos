@@ -6,13 +6,12 @@
 
 **Sistema full stack para gestionar el inventario de una tienda.**
 
-API REST con Express y PostgreSQL · Interfaz con Next.js y React
+API REST con Express y PostgreSQL · Interfaz con Next.js
 
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Express](https://img.shields.io/badge/Express-5-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
 [![Swagger](https://img.shields.io/badge/Swagger-OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)](https://swagger.io)
 [![License](https://img.shields.io/badge/License-MIT-2F81F7?style=flat-square)](./LICENSE)
 
@@ -60,7 +59,7 @@ organizado como una base reutilizable para proyectos de gestión de productos.
 | Runtime | Node.js |
 | Backend | Express 5 · Swagger UI · Morgan |
 | Base de datos | PostgreSQL · `pg` (Pool de conexiones) |
-| Frontend | Next.js 16 (App Router) · React 19 |
+| Frontend | Next.js 16 (App Router sobre React 19) |
 | Estilos | CSS modular del proyecto |
 | Herramientas | Nodemon · Concurrently · Git · Postman |
 
