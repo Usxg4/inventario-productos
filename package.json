@@ -1,0 +1,48 @@
+{
+  "name": "inventario-productos",
+  "version": "1.0.0",
+  "description": "Sistema de inventario full stack: API REST con Express y PostgreSQL, frontend con Next.js y React.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently -k -n API,WEB -c green,cyan \"nodemon --watch src --watch server.js server.js\" \"npm --prefix frontend-nextjs run dev\"",
+    "dev:api": "nodemon --watch src --watch server.js server.js",
+    "dev:frontend": "npm --prefix frontend-nextjs run dev",
+    "frontend": "npm --prefix frontend-nextjs run dev",
+    "build": "npm --prefix frontend-nextjs run build",
+    "lint": "npm --prefix frontend-nextjs run lint",
+    "postinstall": "npm --prefix frontend-nextjs install",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "postgresql",
+    "nextjs",
+    "react",
+    "rest-api",
+    "swagger",
+    "inventario",
+    "fullstack"
+  ],
+  "author": "Euliser Andrés Urrego Usuga <Usxg4@users.noreply.github.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Usxg4/inventario-productos.git"
+  },
+  "homepage": "https://github.com/Usxg4/inventario-productos#readme",
+  "bugs": {
+    "url": "https://github.com/Usxg4/inventario-productos/issues"
+  },
+  "dependencies": {
+    "concurrently": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14",
+    "pg": "^8.23.1",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+frontend-nextjs/node_modules/
+
+# Build de Next.js
+.next/
+frontend-nextjs/.next/
+out/
+dist/
+build/
+
+# Variables de entorno (nunca subir credenciales)
+.env
+.env.*
+!.env.example
+
+# Copia de trabajo antigua (no forma parte del proyecto publicado)
+Proyecto_Final/
+
+# Logs y temporales
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Cobertura y archivos comprimidos
+coverage/
+*.zip
